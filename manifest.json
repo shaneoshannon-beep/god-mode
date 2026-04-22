@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Multiview — YouTube TV Grid",
+  "version": "2.0.0",
+  "description": "Watch 6 YouTube TV streams simultaneously in a broadcast-style multiview grid.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://tv.youtube.com/*",
+    "*://www.youtube.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Multiview"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "strip_frames",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://tv.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; frame-src https://tv.youtube.com https://www.youtube.com https://youtube.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'"
+  }
+}

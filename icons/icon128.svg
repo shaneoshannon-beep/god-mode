@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#07070a"/>
+  <!-- outer frame -->
+  <rect x="4" y="4" width="120" height="120" fill="none" stroke="#1e1e2a" stroke-width="1"/>
+  <!-- amber accent line top -->
+  <line x1="20" y1="4" x2="108" y2="4" stroke="#ffb800" stroke-width="1.5" opacity="0.4"/>
+  <!-- corner brackets -->
+  <path d="M4,16 L4,4 L16,4" fill="none" stroke="#ffb800" stroke-width="1.5" opacity="0.7"/>
+  <path d="M112,4 L124,4 L124,16" fill="none" stroke="#ffb800" stroke-width="1.5" opacity="0.7"/>
+  <path d="M4,112 L4,124 L16,124" fill="none" stroke="#ffb800" stroke-width="1.5" opacity="0.7"/>
+  <path d="M124,112 L124,124 L112,124" fill="none" stroke="#ffb800" stroke-width="1.5" opacity="0.7"/>
+  <!-- 3x2 screen grid -->
+  <!-- row 1 -->
+  <rect x="10" y="18" width="32" height="22" rx="1" fill="#12121a" stroke="#2e2e42" stroke-width="0.75"/>
+  <rect x="10" y="18" width="32" height="22" rx="1" fill="#ffb800" opacity="0.15"/>
+  <polygon points="22,25 22,34 29,29.5" fill="#ffb800" opacity="0.7"/>
+  <rect x="10" y="38" width="32" height="2" rx="0" fill="#ffb800" opacity="0.6"/>
+
+  <rect x="48" y="18" width="32" height="22" rx="1" fill="#12121a" stroke="#2e2e42" stroke-width="0.75"/>
+  <rect x="48" y="18" width="32" height="22" rx="1" fill="#ffb800" opacity="0.1"/>
+  <polygon points="60,25 60,34 67,29.5" fill="#ffb800" opacity="0.5"/>
+  <rect x="48" y="38" width="32" height="2" rx="0" fill="#ffb800" opacity="0.4"/>
+
+  <rect x="86" y="18" width="32" height="22" rx="1" fill="#12121a" stroke="#2e2e42" stroke-width="0.75"/>
+  <rect x="86" y="18" width="32" height="22" rx="1" fill="#ffb800" opacity="0.08"/>
+  <polygon points="98,25 98,34 105,29.5" fill="#ffb800" opacity="0.4"/>
+  <rect x="86" y="38" width="32" height="2" rx="0" fill="#ffb800" opacity="0.3"/>
+
+  <!-- row 2 -->
+  <rect x="10" y="46" width="32" height="22" rx="1" fill="#12121a" stroke="#2e2e42" stroke-width="0.75"/>
+  <rect x="10" y="46" width="32" height="22" rx="1" fill="#ffb800" opacity="0.07"/>
+  <polygon points="22,53 22,62 29,57.5" fill="#ffb800" opacity="0.35"/>
+  <rect x="10" y="66" width="32" height="2" rx="0" fill="#ffb800" opacity="0.25"/>
+
+  <rect x="48" y="46" width="32" height="22" rx="1" fill="#12121a" stroke="#2e2e42" stroke-width="0.75"/>
+  <rect x="48" y="46" width="32" height="22" rx="1" fill="#ffb800" opacity="0.06"/>
+  <polygon points="60,53 60,62 67,57.5" fill="#ffb800" opacity="0.3"/>
+  <rect x="48" y="66" width="32" height="2" rx="0" fill="#ffb800" opacity="0.2"/>
+
+  <rect x="86" y="46" width="32" height="22" rx="1" fill="#12121a" stroke="#2e2e42" stroke-width="0.75"/>
+  <rect x="86" y="46" width="32" height="22" rx="1" fill="#ffb800" opacity="0.05"/>
+  <polygon points="98,53 98,62 105,57.5" fill="#ffb800" opacity="0.25"/>
+  <rect x="86" y="66" width="32" height="2" rx="0" fill="#ffb800" opacity="0.18"/>
+
+  <!-- divider -->
+  <line x1="10" y1="76" x2="118" y2="76" stroke="#1e1e2a" stroke-width="1"/>
+
+  <!-- wordmark -->
+  <text x="10" y="92" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="4" fill="#ffb800" opacity="0.9">MULTI</text>
+  <text x="57" y="92" font-family="monospace" font-size="11" letter-spacing="4" fill="#44445a">VIEW</text>
+
+  <!-- status bar -->
+  <rect x="10" y="98" width="8" height="4" rx="0.5" fill="#00ff88" opacity="0.6"/>
+  <rect x="21" y="98" width="8" height="4" rx="0.5" fill="#ffb800" opacity="0.5"/>
+  <rect x="32" y="98" width="8" height="4" rx="0.5" fill="#ffb800" opacity="0.4"/>
+  <rect x="43" y="98" width="8" height="4" rx="0.5" fill="#ffb800" opacity="0.3"/>
+  <rect x="54" y="98" width="8" height="4" rx="0.5" fill="#7a5800" opacity="0.4"/>
+  <rect x="65" y="98" width="8" height="4" rx="0.5" fill="#7a5800" opacity="0.3"/>
+  <text x="80" y="102" font-family="monospace" font-size="6" letter-spacing="1" fill="#44445a">6-CH</text>
+
+  <!-- bottom accent -->
+  <line x1="20" y1="124" x2="108" y2="124" stroke="#ffb800" stroke-width="1" opacity="0.3"/>
+</svg>
